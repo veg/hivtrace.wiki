@@ -23,7 +23,7 @@ make install (optional)
 ```
 
 5. Run HIV-TRACE with Dummy Dataset
-HIV-TRACE currently only anticipates a FASTA file. A dataset used in an analysis in 2019 is available here. https://github.com/veg/kpnet-global/
+HIV-TRACE currently only anticipates a FASTA file. A dataset used in an analysis in 2019 is available at https://github.com/veg/kpnet-global/blob/master/data/kp-aligned.fas.
 
 The range we're using is 
 
