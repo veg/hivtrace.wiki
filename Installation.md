@@ -1,3 +1,5 @@
+## Installation
+
 1. Create your virtual environment
 `python3.9 -m virtualenv venv`
 
@@ -31,19 +33,24 @@ The site range we are using for this example is
 * Minimum Length : 500
 
 ```
-hivtrace -i ./sequence.fasta -t 0.015 -r /Users/sweaver/Programming/hivtrace/hivtrace/test/rsrc/HXB2_1497.fasta -a resolve -m 500 -g 0.015
+hivtrace -i ./sequence.fasta -t 0.015 -r /Directory/to/hivtrace/hivtrace/test/rsrc/HXB2_1497.fasta -a resolve -m 500 -g 0.015
 ```
 
 Documentation for `hivtrace` is located at https://github.com/veg/hivtrace.
 
+6. Annotate the results file (optional)
+
+Attributes for the dataset we used is available at https://github.com/veg/kpnet-global/blob/master/data/kp-data.tsv. 
+
 ```hivnetworkannotate -n sequence.fasta.results.json -a attributes.json -g schema.json -r```
 
-Some documentation for for `hivnetworkannotate` exists at https://github.com/veg/hivclustering/wiki/hivnetworkannotate.
+Some documentation for for `hivnetworkannotate` exists at https://github.com/veg/hivclustering/wiki/hivnetworkannotate. I prefer to use JSON with hivnetworkannotate, as the command is more approachable. In order to translate an attributes `tsv` to JSON, you can use the following `deno` script. https://github.com/stevenweaver/autotune-app/blob/main/scripts/deno/tsv2json.ts
 
-6. Visualize
+To generate a schema from the attributes, you can use https://github.com/stevenweaver/autotune-app/blob/main/scripts/deno/generateSchema.ts.
 
-https://veg.github.io/hivtrace-viz/
+7. Visualize the results
 
+By navigating to https://veg.github.io/hivtrace-viz/, you can select your results file to view by clicking on `File > Load`.
 
 
 ## Prior Network Handling
